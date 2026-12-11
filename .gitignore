@@ -1,0 +1,5 @@
+.env
+requirements.txt
+.github
+.venv
+chroma_data
